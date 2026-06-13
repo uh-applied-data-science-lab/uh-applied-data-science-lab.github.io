@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Healthcare AI research placeholder</title>
+  <desc id="desc">Abstract healthcare data visualization with nodes and signal lines.</desc>
+  <rect width="1200" height="760" fill="#f8fafc"/>
+  <path d="M96 548c111-122 186-174 304-113 126 66 172 20 251-83 75-99 167-115 279-31 61 46 118 72 188 53" fill="none" stroke="#c8102e" stroke-width="14" stroke-linecap="round"/>
+  <path d="M96 286h190l35-83 69 247 61-164h164l35 77 58-180 59 103h337" fill="none" stroke="#111827" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" opacity=".58"/>
+  <g fill="#c8102e">
+    <circle cx="202" cy="505" r="28"/>
+    <circle cx="400" cy="435" r="28"/>
+    <circle cx="650" cy="352" r="28"/>
+    <circle cx="930" cy="321" r="28"/>
+  </g>
+</svg>
+

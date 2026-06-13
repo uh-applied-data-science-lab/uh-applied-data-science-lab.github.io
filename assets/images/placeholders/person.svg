@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" role="img" aria-labelledby="title desc">
+  <title id="title">Portrait placeholder</title>
+  <desc id="desc">Abstract portrait placeholder for a lab member photo.</desc>
+  <rect width="640" height="640" fill="#f6f7f9"/>
+  <circle cx="320" cy="238" r="104" fill="#c8102e" opacity=".16"/>
+  <circle cx="320" cy="238" r="78" fill="#c8102e" opacity=".28"/>
+  <path d="M155 538c19-112 83-171 165-171s146 59 165 171" fill="#111827" opacity=".08"/>
+  <path d="M197 538c18-78 63-117 123-117s105 39 123 117" fill="#c8102e" opacity=".18"/>
+  <path d="M62 126h516" stroke="#c8102e" stroke-width="10" opacity=".8"/>
+</svg>
+
